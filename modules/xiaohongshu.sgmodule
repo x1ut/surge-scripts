@@ -1,0 +1,11 @@
+#!name=小红书原生保存
+#!version=2.1.1
+#!desc=调整小红书 App 内保存开关和下载地址。图片笔记已真机验证无水印保存；灰色按钮、视频及实况照片的支持范围见说明。不包含其他 App 的解密规则。
+#!homepage=https://github.com/x1ut/surge-scripts/blob/main/docs/xiaohongshu.md
+
+[Script]
+xiaohongshu-native-save = type=http-response,pattern=^https://(?:edith|rec|www)\.xiaohongshu\.com/api/sns/v\d+/(?:note/(?:imagefeed|feed|videofeed|video/save)|homefeed|followfeed)/?(?:\?|$),requires-body=true,max-size=4194304,script-path=https://raw.githubusercontent.com/x1ut/surge-scripts/main/scripts/xiaohongshu.js,timeout=10
+xiaohongshu-save-status = type=generic,script-path=https://raw.githubusercontent.com/x1ut/surge-scripts/main/scripts/xiaohongshu.js,timeout=10
+
+[MITM]
+hostname = %APPEND% edith.xiaohongshu.com, rec.xiaohongshu.com, www.xiaohongshu.com
