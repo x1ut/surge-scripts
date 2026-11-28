@@ -1,0 +1,10 @@
+*.conf
+*.p12
+*.pfx
+.env
+.env.*
+*.log
+captures/
+private/
+.DS_Store
+Thumbs.db
