@@ -1,6 +1,6 @@
-#!name=小红书原生保存
+#!name=小红书资源保存
 #!version=2.1.1
-#!desc=调整小红书 App 内保存开关和下载地址。图片笔记已真机验证无水印保存；灰色按钮、视频及实况照片的支持范围见说明。不包含其他 App 的解密规则。
+#!desc=调整小红书 App 内保存开关和下载地址。图片笔记已真机验证无水印保存；灰色按钮、视频及实况照片的支持范围见说明。
 #!homepage=https://github.com/x1ut/surge-scripts/blob/main/docs/xiaohongshu.md
 
 [Script]
