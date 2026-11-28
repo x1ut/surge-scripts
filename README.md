@@ -2,12 +2,6 @@
 
 集中维护个人使用的 Surge JavaScript 脚本与功能模块，并提供安装地址、使用说明和验证状态。后续新增的功能统一收录到本仓库。
 
-## 模块目录
-
-| 模块 | 用途 | 验证状态 | 安装与说明 |
-| --- | --- | --- | --- |
-| 小红书原生保存 | 在 App 内调整保存开关及下载地址 | 图片笔记已真机验证；其他场景见模块说明 | [模块](https://raw.githubusercontent.com/x1ut/surge-scripts/main/modules/xiaohongshu.sgmodule) · [说明](docs/xiaohongshu.md) |
-
 ## 安装方式
 
 在 Surge 的模块管理中选择从 URL 安装，粘贴相应模块的 Raw 地址。模块会下载所需脚本，无需手动修改主配置。
